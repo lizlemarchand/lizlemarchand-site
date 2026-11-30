@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>From Nice-to-Have to Must-Have: Live Workshop, Jan 12 | Liz Lemarchand</title>
+  <meta name="description" content="They love your offer. So why aren't they buying it? A 90-minute live workshop with Liz Lemarchand on January 12: find out what makes an offer a must-have, and leave with the words to say it." />
+  <link rel="canonical" href="https://lizlemarchand.com/must-have-workshop.html" />
+  <meta property="og:title" content="They love your offer. So why aren't they buying it?" />
+  <meta property="og:description" content="Live workshop with Liz Lemarchand, Tuesday January 12. 90 minutes to turn a nice-to-have offer into a must-have." />
+  <meta property="og:image" content="https://lizlemarchand.com/liz-photo.webp" />
+  <meta property="og:url" content="https://lizlemarchand.com/must-have-workshop.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --warm-cream:   #FDF8F3;
+      --soft-blush:   #F9EDE8;
+      --pale-rose:    #F2D9D9;
+      --blush-mid:    #E8C4BC;
+      --white:        #FFFFFF;
+      --brown:        #2C1810;
+      --brown-mid:    #5C3D2E;
+      --muted:        #9A7B6E;
+      --forest:       #024144;
+      --forest-light: #1E6367;
+      --gold:         #C70252;
+      --gold-light:   #F3C9D6;
+      --gold-pale:    #FBEFF2;
+      --sage:         #9DB39A;
+
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans:  'Inter', system-ui, sans-serif;
+      --max: 1100px;
+      --pad: clamp(1.25rem, 5vw, 3rem);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--sans); background: var(--warm-cream); color: var(--brown); line-height: 1.7; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(253,248,243,0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--gold-light);
+      padding: 0 var(--pad); height: 68px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .nav-brand { display: flex; align-items: center; gap: 0.75rem; }
+    .nav-brand img { height: 46px; width: 46px; object-fit: contain; }
+    .nav-brand-text { font-family: var(--serif); font-size: 1.05rem; font-weight: 500; color: var(--brown); line-height: 1.2; }
+    .nav-brand-text small { display: block; font-size: 0.68rem; font-family: var(--sans); font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+    .nav-links { display: flex; gap: 2rem; list-style: none; align-items: center; }
+    .nav-links a { font-size: 0.78rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--brown-mid); transition: color 0.2s; }
+    .nav-links a:hover { color: var(--forest); }
+    .nav-cta { background: var(--forest) !important; color: var(--white) !important; padding: 0.6rem 1.3rem; border-radius: 40px !important; }
+    .nav-cta:hover { opacity: 0.88 !important; }
+
+    /* ── SHARED ── */
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 var(--pad); }
+    section { padding: clamp(3.5rem, 8vw, 5.5rem) 0; }
+    .eyebrow { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; }
+    h2 { font-family: var(--serif); font-size: clamp(2rem, 4.5vw, 2.8rem); font-weight: 400; line-height: 1.15; color: var(--forest); margin-bottom: 1.5rem; }
+    h2 em { font-style: italic; color: var(--gold); }
+    p { margin-bottom: 1.1rem; color: var(--brown-mid); }
+    p strong, li strong { color: var(--brown); font-weight: 500; }
+    .btn {
+      display: inline-block; background: var(--gold); color: var(--white);
+      font-size: 0.85rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase;
+      padding: 1rem 2.4rem; border-radius: 40px; border: none; cursor: pointer;
+      transition: opacity 0.2s, transform 0.2s; font-family: var(--sans);
+    }
+    .btn:hover { opacity: 0.9; transform: translateY(-2px); }
+    .btn:focus-visible, .form-field input:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+    /* ── HERO ── */
+    .hero {
+      padding-top: calc(68px + clamp(3rem, 8vw, 5.5rem));
+      background: linear-gradient(160deg, var(--warm-cream) 45%, var(--soft-blush) 100%);
+      text-align: center;
+    }
+    .hero h1 {
+      font-family: var(--serif); font-size: clamp(2.5rem, 7vw, 4.3rem);
+      font-weight: 400; line-height: 1.08; color: var(--forest); margin-bottom: 1.5rem;
+    }
+    .hero h1 em { font-style: italic; color: var(--gold); }
+    .hero .sub { font-size: clamp(1rem, 2.2vw, 1.15rem); max-width: 40em; margin: 0 auto 1.75rem; }
+    .hero .sub em { font-family: var(--serif); font-size: 1.15em; color: var(--brown); }
+    .date-card {
+      display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.25rem;
+      background: var(--white); border: 1px solid var(--blush-mid); border-radius: 14px;
+      padding: 0.9rem 1.4rem; margin-bottom: 2rem; font-size: 0.88rem; color: var(--brown);
+    }
+    .date-card b { font-weight: 500; color: var(--forest); }
+    .hero-note { font-size: 0.8rem; color: var(--muted); margin-top: 1rem; }
+
+    /* ── PAIN ── */
+    .pain { background: var(--white); }
+    .quote-line { font-family: var(--serif); font-size: clamp(1.35rem, 3vw, 1.7rem); font-style: italic; color: var(--brown); line-height: 1.45; margin-bottom: 1.2rem; }
+    .checks { list-style: none; margin: 1.75rem 0; display: grid; gap: 0.85rem; }
+    .checks li { position: relative; padding-left: 2rem; color: var(--brown-mid); }
+    .checks li::before { content: ''; position: absolute; left: 0; top: 0.55em; width: 0.85rem; height: 0.85rem; border-radius: 50%; border: 2px solid var(--gold); }
+    .big-line { font-family: var(--serif); font-size: clamp(1.6rem, 3.6vw, 2.1rem); color: var(--forest); line-height: 1.3; margin-top: 2rem; }
+
+    /* ── OUTCOMES ── */
+    .outcomes { background: linear-gradient(180deg, var(--warm-cream), var(--soft-blush)); }
+    .steps { list-style: none; display: grid; gap: 1rem; margin: 2rem 0 1.75rem; counter-reset: s; }
+    .steps li {
+      counter-increment: s; position: relative;
+      background: var(--white); border: 1px solid var(--blush-mid); border-radius: 16px;
+      padding: 1.3rem 1.4rem 1.3rem 4.2rem; color: var(--brown-mid);
+    }
+    .steps li::before {
+      content: counter(s); position: absolute; left: 1.2rem; top: 1.15rem;
+      width: 2.1rem; height: 2.1rem; border-radius: 50%; background: var(--forest); color: var(--white);
+      font-family: var(--serif); font-size: 1.15rem; display: flex; align-items: center; justify-content: center;
+    }
+    .no-list { font-family: var(--serif); font-size: 1.35rem; color: var(--forest); font-style: italic; }
+
+    /* ── ABOUT ── */
+    .about-grid { display: grid; grid-template-columns: 260px 1fr; gap: 2.5rem; align-items: start; max-width: var(--max); }
+    .about-photo { border-radius: 20px; overflow: hidden; border: 6px solid var(--white); box-shadow: 0 12px 36px rgba(44,24,16,0.12); }
+    .about-photo img { width: 100%; height: auto; }
+
+    /* ── HOW ── */
+    .how { background: var(--white); }
+    .how-steps { display: grid; gap: 1rem; margin: 1.5rem 0 0; }
+    .how-step { border-left: 4px solid var(--gold); padding: 0.35rem 0 0.35rem 1.25rem; border-radius: 0; }
+    .how-step h3 { font-family: var(--serif); font-size: 1.45rem; font-weight: 500; color: var(--forest); margin-bottom: 0.3rem; }
+    .how-step p { margin: 0; }
+
+    /* ── INSIDE ── */
+    .inside-list { list-style: none; display: grid; gap: 0.85rem; margin: 1.5rem 0; }
+    .inside-list li { background: var(--white); border: 1px solid var(--blush-mid); border-radius: 14px; padding: 1rem 1.25rem; color: var(--brown-mid); }
+
+    /* ── FORM ── */
+    .seat { background: var(--soft-blush); }
+    .form-card { background: var(--forest); border-radius: 22px; padding: clamp(1.75rem, 5vw, 2.75rem); max-width: 560px; margin: 0 auto; text-align: center; }
+    .form-card .eyebrow { color: var(--gold-light); }
+    .form-card h2 { color: var(--warm-cream); margin-bottom: 0.75rem; }
+    .form-card .form-sub { color: rgba(253,248,243,0.8); margin-bottom: 1.5rem; }
+    .form-field { margin-bottom: 0.9rem; text-align: left; }
+    .form-field label { display: block; font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: rgba(253,248,243,0.75); margin-bottom: 0.35rem; }
+    .form-field input {
+      width: 100%; padding: 0.9rem 1rem; border-radius: 10px;
+      border: 1.5px solid rgba(243,201,214,0.35); background: rgba(253,248,243,0.08);
+      color: var(--warm-cream); font-family: var(--sans); font-size: 1rem; outline: none;
+    }
+    .form-field input::placeholder { color: rgba(253,248,243,0.45); }
+    .form-field input:focus { border-color: var(--gold-light); background: rgba(253,248,243,0.12); }
+    .form-card .btn { width: 100%; margin-top: 0.5rem; }
+    .form-note { font-size: 0.75rem; color: rgba(253,248,243,0.6); margin: 0.9rem 0 0; line-height: 1.6; }
+    .form-note a { color: rgba(253,248,243,0.85); text-decoration: underline; }
+    .hp { position: absolute; left: -9999px; }
+
+    /* ── FAQ ── */
+    .faq details { border-bottom: 1px solid var(--blush-mid); padding: 1.1rem 0; }
+    .faq summary { cursor: pointer; font-family: var(--serif); font-size: 1.35rem; color: var(--forest); list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: '+'; color: var(--gold); font-family: var(--sans); font-size: 1.3rem; line-height: 1.2; }
+    .faq details[open] summary::after { content: '–'; }
+    .faq details p { margin: 0.75rem 0 0; }
+
+    /* ── FINAL ── */
+    .final { background: var(--forest); text-align: center; }
+    .final p.big { font-family: var(--serif); font-size: clamp(1.7rem, 4vw, 2.4rem); color: var(--warm-cream); line-height: 1.3; max-width: 26em; margin: 0 auto 1rem; }
+    .final p { color: rgba(253,248,243,0.8); }
+
+    /* ── FOOTER ── */
+    footer { background: var(--brown); padding: 2.5rem var(--pad); }
+    .footer-inner { max-width: var(--max); margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
+    .footer-brand { display: flex; align-items: center; gap: 0.6rem; }
+    .footer-brand img { height: 36px; width: 36px; object-fit: contain; opacity: 0.9; }
+    .footer-brand span { font-family: var(--serif); font-size: 1rem; color: var(--warm-cream); }
+    .footer-links { display: flex; gap: 1.75rem; list-style: none; flex-wrap: wrap; }
+    .footer-links a { font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: rgba(253,248,243,0.45); transition: color 0.2s; }
+    .footer-links a:hover { color: var(--gold-light); }
+    .footer-copy { font-size: 0.7rem; color: rgba(253,248,243,0.3); }
+
+    @media (max-width: 900px) { .nav-links { display: none; } }
+    @media (max-width: 720px) {
+      .about-grid { grid-template-columns: 1fr; }
+      .about-photo { max-width: 260px; }
+      .steps li { padding-left: 3.6rem; }
+      .steps li::before { left: 0.9rem; }
+    }
+  </style>
+  <script src="/consent.js" defer></script>
+</head>
+<body data-pixel-event="ViewContent">
+
+<nav>
+  <a href="/" class="nav-brand">
+    <img src="/logo.png" alt="Money & Growth for Women" />
+    <div class="nav-brand-text">
+      Liz Lemarchand
+      <small>Money &amp; Growth for Women</small>
+    </div>
+  </a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  <ul class="nav-links">
+    <li><a href="/#about">About</a></li>
+    <li><a href="/blog.html">Blog</a></li>
+    <li><a href="#seat" class="nav-cta">Save my seat</a></li>
+  </ul>
+</nav>
+
+<!-- 1. HERO -->
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Live online workshop · Tuesday, January 12</p>
+    <h1>They love your offer.<br />So why aren't they <em>buying it?</em></h1>
+    <p class="sub">Because right now, it feels like a <em>nice-to-have</em>. In 90 minutes, live with me, you'll find out what makes an offer a <em>must-have</em>, and you'll leave with the words to say it.</p>
+    <div class="date-card">
+      <span><b>Tue Jan 12, 2027</b></span>
+      <span>18:00 Paris</span>
+      <span>12:00 New York</span>
+      <span>9:00 Pacific</span>
+      <span>90 min, live online, replay included</span>
+    </div>
+    <div><a href="#seat" class="btn">Save my seat</a></div>
+    <p class="hero-note">Your ticket is $27, inside my community. Joining it is my gift.</p>
+  </div>
+  <div style="height: clamp(3rem, 7vw, 4.5rem)"></div>
+</header>
+
+<!-- 2. PAIN -->
+<section class="pain">
+  <div class="wrap">
+    <p class="eyebrow">Does this sound like you?</p>
+    <p class="quote-line">You explain your offer. She smiles. She says, "That sounds amazing."<br />And then: "Let me think about it."</p>
+    <p>You never hear from her again.</p>
+    <ul class="checks">
+      <li>People compliment your work, but your calendar stays half empty.</li>
+      <li>You over-explain your offer, hoping the next sentence will be the one that lands.</li>
+      <li>Your stomach drops right before you say your price, and sometimes you discount before anyone even asks.</li>
+      <li>You'd rather do anything than follow up, because it feels like chasing.</li>
+    </ul>
+    <p>Here's what I want you to hear: <strong>it's not your price, and it's not you.</strong> Your offer is sitting on the "nice-to-have" shelf, right next to the scented candles and the gym membership she means to use.</p>
+    <p class="big-line">Nobody "thinks about" buying something they feel they need.</p>
+  </div>
+</section>
+
+<!-- 3. OUTCOMES -->
+<section class="outcomes">
+  <div class="wrap">
+    <p class="eyebrow">January 12 · 90 minutes</p>
+    <h2>In 90 minutes, you'll <em>walk away</em> with</h2>
+    <ol class="steps">
+      <li><strong>The 3 leaks.</strong> The 3 places money quietly slips out of your business. Most of us have all three, and once you see them, you can't unsee them.</li>
+      <li><strong>Why she says "maybe later"</strong> (it's almost never the price), and what moves your offer into the "I need this now" pile.</li>
+      <li><strong>Your must-have message, written live.</strong> One clear sentence that makes someone lean in instead of nodding politely.</li>
+      <li><strong>2 marketing messages you can use the next day</strong>, in a post, a DM, or a conversation.</li>
+      <li><strong>Live hot seats.</strong> I work on real offers on the call, so you watch a nice-to-have turn into a must-have in real time.</li>
+    </ol>
+    <p>Plus the workshop workbook (fill it in on screen or print it) and the replay.</p>
+    <p class="no-list">No scripts. No pushy tactics. No bro-marketing. Just a clear way to talk about what you do so the right people want it.</p>
+    <p style="margin-top:1.75rem"><a href="#seat" class="btn">Save my seat</a></p>
+  </div>
+</section>
+
+<!-- 4. WHO -->
+<section>
+  <div class="wrap about-grid">
+    <div class="about-photo"><img src="/liz-photo.webp" alt="Liz Lemarchand" width="520" height="650" loading="lazy" /></div>
+    <div>
+      <p class="eyebrow">Who's teaching this</p>
+      <h2>I'm Liz Lemarchand, and I've spent 25 years on the <em>selling side</em> of business.</h2>
+      <p>I started as a consultant at Ernst &amp; Young in Washington, D.C. At 24 I left with a backpack, moved to France, got my MBA, and built a career in sales and marketing. I've sat across the table from buyers my whole working life. I know exactly what makes someone say yes, and what makes them say "I'll think about it."</p>
+      <p>Then I became a certified NLP coach, because I kept watching brilliant women freeze at the exact moment they needed to sell. It isn't a skills problem. It's what happens in your body when you're about to say your price.</p>
+      <p>Oh, and I do stand-up comedy. Nothing teaches you to handle a "no" like a silent room at 10 pm. 😄</p>
+      <p>Today I lead <strong>Money &amp; Growth for Women</strong>, a community of 450+ women entrepreneurs learning to sell in a way that feels like <em>them</em>: calm, clear, and never pushy.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. HOW TO GET YOUR SEAT -->
+<section class="how">
+  <div class="wrap">
+    <p class="eyebrow">How to get your seat</p>
+    <h2>The honest version</h2>
+    <p>The workshop happens inside my online community, <strong>Money &amp; Growth for Women</strong>, on Skool. That's where the live call, the replay and the workbook live.</p>
+    <div class="how-steps">
+      <div class="how-step">
+        <h3>1. Your membership is my gift.</h3>
+        <p>Membership is normally $5 a year. Leave your name and email below and I'll send you a personal invitation to join for $0.</p>
+      </div>
+      <div class="how-step">
+        <h3>2. Accept your invitation.</h3>
+        <p>It comes by email from Skool. I send every invitation personally, so it can take up to 24 hours. I'll email you as soon as you sign up so you know it's on its way.</p>
+      </div>
+      <div class="how-step">
+        <h3>3. Grab your workshop ticket inside.</h3>
+        <p>It's pinned at the top of the community. Your ticket is $27.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. INSIDE -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">The moment you join</p>
+    <h2>This is <em>yours</em></h2>
+    <ul class="inside-list">
+      <li><strong>My signature course, "Selling for Women Who Hate Sales"</strong>: start today, at your own pace</li>
+      <li><strong>450+ women who get it</strong>: no "crush it at 5 am", no one judging you for hating sales</li>
+      <li><strong>Live events</strong> and our <strong>Book Club</strong></li>
+      <li>A place to ask the questions you'd feel silly asking anywhere else</li>
+    </ul>
+    <p>So you're not just waiting for January 12. You can start shifting how you talk about your offer this week.</p>
+  </div>
+</section>
+
+<!-- 7. FORM -->
+<section class="seat" id="seat">
+  <div class="wrap">
+    <div class="form-card">
+      <p class="eyebrow">My gift to you</p>
+      <h2>Get your invitation</h2>
+      <p class="form-sub">Membership to Money &amp; Growth for Women (normally $5/year), then grab your $27 workshop ticket inside.</p>
+      <form name="workshop-invitation" method="POST" action="/thank-you-workshop.html" data-netlify="true" netlify-honeypot="company">
+        <input type="hidden" name="form-name" value="workshop-invitation" />
+        <p class="hp"><label>Leave this empty: <input name="company" tabindex="-1" autocomplete="off" /></label></p>
+        <div class="form-field">
+          <label for="f-name">First name</label>
+          <input id="f-name" type="text" name="name" placeholder="Your first name" autocomplete="given-name" required />
+        </div>
+        <div class="form-field">
+          <label for="f-email">Email</label>
+          <input id="f-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required />
+        </div>
+        <button type="submit" class="btn">Send me my invitation</button>
+        <p class="form-note">You'll get your Skool invitation plus emails from me about the workshop and my work. Unsubscribe anytime with one click. <a href="/privacy-policy.html">Privacy policy</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- 8. FAQ -->
+<section class="faq">
+  <div class="wrap">
+    <p class="eyebrow">Questions</p>
+    <h2>Good to know</h2>
+    <details>
+      <summary>Is the workshop free?</summary>
+      <p>No, and I want to be upfront about that. Your membership is my gift. The workshop ticket is $27, and you buy it inside the community. That's on purpose: when you invest in yourself, even a little, you show up and do the work, and I want to work with women who are committed to their business.</p>
+    </details>
+    <details>
+      <summary>Why do I have to join Skool?</summary>
+      <p>Because that's where everything happens: the live call, the replay, the workbook, and the women you'll meet. One place, no Zoom links to hunt for.</p>
+    </details>
+    <details>
+      <summary>When does my invitation arrive?</summary>
+      <p>Within 24 hours, usually sooner. If you don't see it, check your spam and Promotions folders, or reply to my email and I'll sort it out.</p>
+    </details>
+    <details>
+      <summary>What if I can't make it live?</summary>
+      <p>Buy your ticket and the replay is yours (available until March 19). Live is better though: that's where the hot seats happen.</p>
+    </details>
+    <details>
+      <summary>Is this for me if my business is brand new?</summary>
+      <p>If you have an offer, or an idea you want to sell, yes. You'll leave knowing how to shape it so people want it.</p>
+    </details>
+    <details>
+      <summary>Will you try to sell me something?</summary>
+      <p>At the end, I'll tell you about my 8-week program for women who want to go further with me. It's a short, clear invitation, and you're completely free to say no. Honestly, that's the whole point of my work.</p>
+    </details>
+  </div>
+</section>
+
+<!-- 9. FINAL -->
+<section class="final">
+  <div class="wrap">
+    <p class="big">Your offer deserves to be the thing she can't stop thinking about, not the thing she'll "think about."</p>
+    <p>See you on January 12.</p>
+    <p style="margin-top:1.5rem"><a href="#seat" class="btn">Send me my invitation</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="/logo.png" alt="Money & Growth for Women" />
+      <span>Liz Lemarchand</span>
+    </div>
+    <ul class="footer-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/blog.html">Blog</a></li>
+      <li><a href="https://www.instagram.com/lizlemarchand/" target="_blank">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@lizlemarchand" target="_blank">YouTube</a></li>
+      <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+      <li><a href="#" data-cookie-settings>Cookie settings</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Liz Lemarchand &middot; All Rights Reserved</p>
+  </div>
+</footer>
+
+<style>
+  .nav-toggle { display: none; background: none; border: none; font-size: 1.6rem; color: var(--forest, #024144); cursor: pointer; padding: 0.4rem 0.6rem; line-height: 1; margin-left: auto; z-index: 1001; }
+  @media (max-width: 900px) {
+    .nav-toggle { display: block; }
+    .nav-links { position: fixed; top: 0; right: -100%; width: min(80vw, 320px); height: 100vh; background: var(--warm-cream, #FDF8F3); flex-direction: column; align-items: flex-start; gap: 0; padding: 6rem 2rem 2rem; box-shadow: -8px 0 30px rgba(44,24,16,0.12); transition: right 0.3s ease; z-index: 1000; overflow-y: auto; }
+    .nav-links.active { right: 0; display: flex; }
+    .nav-links li { width: 100%; }
+    .nav-links li a { display: block; padding: 0.9rem 0; border-bottom: 1px solid rgba(44,24,16,0.08); font-size: 0.85rem; }
+    .nav-links li:has(a.nav-cta) { border-bottom: none; text-align: center; margin-top: 0.5rem; }
+    .nav-links li a.nav-cta { display: inline-flex; align-items: center; justify-content: center; width: auto; padding: 0.65rem 1.8rem !important; }
+  }
+</style>
+<script>
+  (function () {
+    var btn = document.getElementById('navToggle');
+    var links = document.querySelector('.nav-links');
+    if (!btn || !links) return;
+    function closeMenu() { links.classList.remove('active'); btn.textContent = '☰'; btn.setAttribute('aria-expanded', 'false'); }
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var isOpen = links.classList.toggle('active');
+      btn.textContent = isOpen ? '✕' : '☰';
+      btn.setAttribute('aria-expanded', String(isOpen));
+    });
+    links.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', closeMenu); });
+    document.addEventListener('click', function (e) {
+      if (links.classList.contains('active') && !links.contains(e.target) && e.target !== btn) closeMenu();
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+  })();
+</script>
+</body>
+</html>
