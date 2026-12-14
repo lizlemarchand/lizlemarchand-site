@@ -27,18 +27,19 @@ Instead: name the offer, what it does for her, and the price, then give one clea
 
 ## Every page and CTA
 - One clear next step per section. A button beats a vague link.
-- Name prices plainly: Standard $5/year, Premium $37/month or $347/year, VIP $275/month.
-- Never call the community "free". Joining is Standard at $5/year. The lead magnets (Decoder, Audit, quiz) are free.
+- The community is free to join (from December 2026). The lead magnets (Decoder, Audit, Scorecard) are free too.
+- Name prices plainly: Premium $37/month or $347/year, VIP $275/month (VIP is closed to new members from Dec 26, 2026).
 - The method is always written in this order: **Clear. Kind. True.** (never "Kind, Clear, and True").
 - Blog post CTAs point to the Sales Conversation Decoder.
 - The archetype quiz is retired (Nov 2026). The front door is the Sales Freeze Scorecard (sales-freeze-scorecard.html), which keeps the Netlify form name "archetype-quiz-leads" so the systeme.io connection and "Website Quiz" tag keep working. Never rename that form.
-- **Front door:** the Sales Freeze Scorecard leads to the Sales Conversation Decoder. Every channel points there.
+- **Front door:** on this website, the Sales Freeze Scorecard leads to the Sales Conversation Decoder. The website is the organic/SEO lead engine. YouTube, Instagram and Facebook point to the Skool About page (https://www.skool.com/money-growth-for-women-2353/about), not to this site.
 
 ## Lead magnets and email (systeme.io)
 Forms are Netlify Forms; contacts land in systeme.io with a tag:
 - Sales Conversation Decoder → tag "Sales Conversation Decoder"
 - Permission Signals Audit → tag "Permission Signals Audit"
-- Sales Freeze Scorecard (form "archetype-quiz-leads") → tag "Website Quiz" → Quiz Welcome sequence (Freeze Point emails)
+- Sales Freeze Scorecard (form "archetype-quiz-leads") → tag "Website Quiz" → Quiz Welcome sequence (Freeze Point emails). Never rename archetype-quiz-leads.
+- The Netlify form "workshop-invitation" is retired (Dec 2026): the workshop page links straight to the Skool About page. Its Zap stays but receives nothing. thank-you-workshop.html still exists, but nothing links to it.
 - Newsletter → tag "Newsletter"
 systeme.io plan caps automation rules at 10, so check before adding a new tag-triggered sequence.
 

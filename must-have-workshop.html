@@ -78,7 +78,7 @@
       transition: opacity 0.2s, transform 0.2s; font-family: var(--sans);
     }
     .btn:hover { opacity: 0.9; transform: translateY(-2px); }
-    .btn:focus-visible, .form-field input:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+    .btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
     /* ── HERO ── */
     .hero {
@@ -140,25 +140,13 @@
     .inside-list { list-style: none; display: grid; gap: 0.85rem; margin: 1.5rem 0; }
     .inside-list li { background: var(--white); border: 1px solid var(--blush-mid); border-radius: 14px; padding: 1rem 1.25rem; color: var(--brown-mid); }
 
-    /* ── FORM ── */
+    /* ── SEAT ── */
     .seat { background: var(--soft-blush); }
     .form-card { background: var(--forest); border-radius: 22px; padding: clamp(1.75rem, 5vw, 2.75rem); max-width: 560px; margin: 0 auto; text-align: center; }
     .form-card .eyebrow { color: var(--gold-light); }
     .form-card h2 { color: var(--warm-cream); margin-bottom: 0.75rem; }
     .form-card .form-sub { color: rgba(253,248,243,0.8); margin-bottom: 1.5rem; }
-    .form-field { margin-bottom: 0.9rem; text-align: left; }
-    .form-field label { display: block; font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: rgba(253,248,243,0.75); margin-bottom: 0.35rem; }
-    .form-field input {
-      width: 100%; padding: 0.9rem 1rem; border-radius: 10px;
-      border: 1.5px solid rgba(243,201,214,0.35); background: rgba(253,248,243,0.08);
-      color: var(--warm-cream); font-family: var(--sans); font-size: 1rem; outline: none;
-    }
-    .form-field input::placeholder { color: rgba(253,248,243,0.45); }
-    .form-field input:focus { border-color: var(--gold-light); background: rgba(253,248,243,0.12); }
     .form-card .btn { width: 100%; margin-top: 0.5rem; }
-    .form-note { font-size: 0.75rem; color: rgba(253,248,243,0.6); margin: 0.9rem 0 0; line-height: 1.6; }
-    .form-note a { color: rgba(253,248,243,0.85); text-decoration: underline; }
-    .hp { position: absolute; left: -9999px; }
 
     /* ── FAQ ── */
     .faq details { border-bottom: 1px solid var(--blush-mid); padding: 1.1rem 0; }
@@ -208,7 +196,7 @@
   <ul class="nav-links">
     <li><a href="/#about">About</a></li>
     <li><a href="/blog.html">Blog</a></li>
-    <li><a href="#seat" class="nav-cta">Save my seat</a></li>
+    <li><a href="https://www.skool.com/money-growth-for-women-2353/about" class="nav-cta">Join free &amp; save my seat</a></li>
   </ul>
 </nav>
 
@@ -225,8 +213,8 @@
       <span>9:00 Pacific</span>
       <span>90 min, live online, replay included</span>
     </div>
-    <div><a href="#seat" class="btn">Save my seat</a></div>
-    <p class="hero-note">Your ticket is $27, inside my community. Joining it is my gift.</p>
+    <div><a href="https://www.skool.com/money-growth-for-women-2353/about" class="btn">Join free &amp; save my seat</a></div>
+    <p class="hero-note">Join my community free, then grab your $27 ticket inside.</p>
   </div>
   <div style="height: clamp(3rem, 7vw, 4.5rem)"></div>
 </header>
@@ -262,7 +250,7 @@
     </ol>
     <p>Plus the workshop workbook (fill it in on screen or print it) and the replay.</p>
     <p class="no-list">No scripts. No pushy tactics. No bro-marketing. Just a clear way to talk about what you do so the right people want it.</p>
-    <p style="margin-top:1.75rem"><a href="#seat" class="btn">Save my seat</a></p>
+    <p style="margin-top:1.75rem"><a href="https://www.skool.com/money-growth-for-women-2353/about" class="btn">Join free &amp; save my seat</a></p>
   </div>
 </section>
 
@@ -285,20 +273,20 @@
 <section class="how">
   <div class="wrap">
     <p class="eyebrow">How to get your seat</p>
-    <h2>The honest version</h2>
+    <h2>Getting your seat takes two minutes</h2>
     <p>The workshop happens inside my online community, <strong>Money &amp; Growth for Women</strong>, on Skool. That's where the live call, the replay and the workbook live.</p>
     <div class="how-steps">
       <div class="how-step">
-        <h3>1. Your membership is my gift.</h3>
-        <p>Membership is normally $5 a year. Leave your name and email below and I'll send you a personal invitation to join for $0.</p>
+        <h3>1. Join my community. It's free.</h3>
+        <p>Click the button, then join on the Skool page. New to Skool? It asks for your name and email to create your account, and that's it.</p>
       </div>
       <div class="how-step">
-        <h3>2. Accept your invitation.</h3>
-        <p>It comes by email from Skool. I send every invitation personally, so it can take up to 24 hours. I'll email you as soon as you sign up so you know it's on its way.</p>
+        <h3>2. I welcome every new member personally.</h3>
+        <p>Usually within a few hours.</p>
       </div>
       <div class="how-step">
-        <h3>3. Grab your workshop ticket inside.</h3>
-        <p>It's pinned at the top of the community. Your ticket is $27.</p>
+        <h3>3. Grab your workshop ticket.</h3>
+        <p>It's pinned at the top of the community: $27, with the replay and workbook. Already a Premium member? Your seat is included.</p>
       </div>
     </div>
   </div>
@@ -319,27 +307,14 @@
   </div>
 </section>
 
-<!-- 7. FORM -->
+<!-- 7. JOIN -->
 <section class="seat" id="seat">
   <div class="wrap">
     <div class="form-card">
-      <p class="eyebrow">My gift to you</p>
-      <h2>Get your invitation</h2>
-      <p class="form-sub">Membership to Money &amp; Growth for Women (normally $5/year), then grab your $27 workshop ticket inside.</p>
-      <form name="workshop-invitation" method="POST" action="/thank-you-workshop.html" data-netlify="true" netlify-honeypot="company">
-        <input type="hidden" name="form-name" value="workshop-invitation" />
-        <p class="hp"><label>Leave this empty: <input name="company" tabindex="-1" autocomplete="off" /></label></p>
-        <div class="form-field">
-          <label for="f-name">First name</label>
-          <input id="f-name" type="text" name="name" placeholder="Your first name" autocomplete="given-name" required />
-        </div>
-        <div class="form-field">
-          <label for="f-email">Email</label>
-          <input id="f-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required />
-        </div>
-        <button type="submit" class="btn">Send me my invitation</button>
-        <p class="form-note">You'll get your Skool invitation plus emails from me about the workshop and my work. Unsubscribe anytime with one click. <a href="/privacy-policy.html">Privacy policy</a></p>
-      </form>
+      <p class="eyebrow">Ready?</p>
+      <h2>Join free, then grab your ticket</h2>
+      <p class="form-sub">Membership to Money &amp; Growth for Women is free. Your workshop ticket is $27, inside.</p>
+      <a href="https://www.skool.com/money-growth-for-women-2353/about" class="btn">Join free on Skool</a>
     </div>
   </div>
 </section>
@@ -351,15 +326,15 @@
     <h2>Good to know</h2>
     <details>
       <summary>Is the workshop free?</summary>
-      <p>No, and I want to be upfront about that. Your membership is my gift. The workshop ticket is $27, and you buy it inside the community. That's on purpose: when you invest in yourself, even a little, you show up and do the work, and I want to work with women who are committed to their business.</p>
+      <p>The community is free. The workshop ticket is $27, and you buy it inside. That's on purpose: when you invest in yourself, even a little, you show up and do the work, and I want to work with women who are committed to their business.</p>
     </details>
     <details>
       <summary>Why do I have to join Skool?</summary>
       <p>Because that's where everything happens: the live call, the replay, the workbook, and the women you'll meet. One place, no Zoom links to hunt for.</p>
     </details>
     <details>
-      <summary>When does my invitation arrive?</summary>
-      <p>Within 24 hours, usually sooner. If you don't see it, check your spam and Promotions folders, or reply to my email and I'll sort it out.</p>
+      <summary>Do I need a Skool account?</summary>
+      <p>If you don't have one, Skool creates it when you join: name, email, password. It's free and takes about a minute.</p>
     </details>
     <details>
       <summary>What if I can't make it live?</summary>
@@ -371,7 +346,7 @@
     </details>
     <details>
       <summary>Will you try to sell me something?</summary>
-      <p>At the end, I'll tell you about my 8-week program for women who want to go further with me. It's a short, clear invitation, and you're completely free to say no. Honestly, that's the whole point of my work.</p>
+      <p>At the end, I'll tell you how you can keep working with me. It's short and clear, and you're completely free to say no. Honestly, that's the whole point of my work.</p>
     </details>
   </div>
 </section>
@@ -381,7 +356,7 @@
   <div class="wrap">
     <p class="big">Your offer deserves to be the thing she can't stop thinking about, not the thing she'll "think about."</p>
     <p>See you on January 12.</p>
-    <p style="margin-top:1.5rem"><a href="#seat" class="btn">Send me my invitation</a></p>
+    <p style="margin-top:1.5rem"><a href="https://www.skool.com/money-growth-for-women-2353/about" class="btn">Join free &amp; save my seat</a></p>
   </div>
 </section>
 
